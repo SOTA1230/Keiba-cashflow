@@ -1,12 +1,13 @@
 <!doctype html>
 <html lang="ja">
+  <head>
     <meta charset="utf-8" />
 
     <!--様々なデバイスに対応する設定-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!--CSSの設定-->
-    <link rel="stylesheet" href="https://unpig.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="https://unpig.com/ress/dist/ress.min.css" />
     <link rel="stylesheet" href="./CSS/style.css" />
 
     <title>競馬収支管理</title>
@@ -21,11 +22,13 @@
     </header>
 
     <main>
-
+      <label for="investment">投資金額：</label>
+      <input type="number" placeholder="1000" id="investment" /><br />
+      <label for="collect">回収金額：</label>
+      <input type="number" placeholder="2000" id="collect" /><br />
+      <strong><output id="result">0</output>円</strong>
     </main>
 
-    <footer>
-      
-    </footer>
+    <footer></footer>
   </body>
 </html>
